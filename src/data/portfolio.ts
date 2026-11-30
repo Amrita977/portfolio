@@ -29,6 +29,7 @@ export interface SkillGroup {
 export const PROFILE = {
   name: "Amrita Rajvansh",
   monogram: "ANMT",
+  photo: "/images/amrita.jpg",
   tagline:
     "Prospective Ph.D. Scholar | Computer Science & Engineering (GATE & UGC-NET Qualified)",
   location: "Sanjay Nagar, Ghaziabad, U.P., India",

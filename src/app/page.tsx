@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   EDUCATION,
   EXPERIENCE,
@@ -81,13 +82,17 @@ export default function Home() {
             </div>
 
             <div className="flex justify-center lg:col-span-4 lg:justify-end">
-              <div className="flex h-64 w-64 flex-col items-center justify-center rounded-xl border-2 border-primary bg-secondary p-6 text-center sm:h-72 sm:w-72">
-                <span className="font-mono text-5xl font-bold tracking-widest text-primary">
-                  {PROFILE.monogram}
-                </span>
-                <span className="mt-3 font-mono text-xs uppercase tracking-widest text-foreground/80">
-                  CSE • GATE • UGC-NET
-                </span>
+              <div className="relative w-64 overflow-hidden rounded-xl border-2 border-primary bg-secondary p-2 sm:w-72">
+                <div className="relative aspect-[4/5] w-full overflow-hidden rounded-lg">
+                  <Image
+                    src={PROFILE.photo}
+                    alt={PROFILE.name}
+                    fill
+                    priority
+                    className="object-cover object-top grayscale transition-all duration-300 hover:grayscale-0"
+                    sizes="(max-width: 768px) 256px, 288px"
+                  />
+                </div>
               </div>
             </div>
           </div>
