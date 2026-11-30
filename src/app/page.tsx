@@ -19,6 +19,7 @@ import {
   CheckCircle2,
   Compass,
   Cpu,
+  Download,
   FlaskConical,
   FolderGit2,
   Globe,
@@ -77,6 +78,14 @@ export default function Home() {
                 >
                   <Globe className="mr-2 h-4 w-4" />
                   {PROFILE.websiteDisplay}
+                </a>
+                <a
+                  href="/Amrita_Rajvansh_ATS_Resume.pdf"
+                  download="Amrita_Rajvansh_ATS_Resume.pdf"
+                  className={buttonVariants({ variant: "outline" })}
+                >
+                  <Download className="mr-2 h-4 w-4" />
+                  ATS Resume
                 </a>
               </div>
             </div>
