@@ -4,6 +4,9 @@ export interface Publication {
   date: string;
   type: "Conference" | "Journal";
   venue: string;
+  url?: string;
+  linkLabel?: string;
+  pdfUrl?: string;
 }
 
 export interface ExperienceItem {
@@ -34,6 +37,10 @@ export const PROFILE = {
     "Prospective Ph.D. Scholar | Computer Science & Engineering (GATE & UGC-NET Qualified)",
   location: "Sanjay Nagar, Ghaziabad, U.P., India",
   email: "Amritarajbansh@gmail.com",
+  linkedin: "https://www.linkedin.com/in/amrita-rajvansh-371a68425/",
+  linkedinDisplay: "LinkedIn",
+  scholar: "https://scholar.google.com/citations?user=AQ8SqEMAAAAJ",
+  scholarDisplay: "Google Scholar",
   website: "https://amrita.yourdev.in",
   websiteDisplay: "amrita.yourdev.in",
   objective:
@@ -80,7 +87,10 @@ export const PUBLICATIONS: Publication[] = [
     date: "2026",
     type: "Journal",
     venue:
-      "Journal of Informatics Electrical and Electronics Engineering (JIEEE), Vol. 07, Issue 03, pp. 1–11 (ISSN: 2582-7006)",
+      "Journal of Informatics Electrical and Electronics Engineering (JIEEE), Vol. 7, Issue 3, pp. 1–11 • DOI: 10.54060/a2zjournals.jieee.229",
+    url: "https://jieee.a2zjournals.com/index.php/ieee/article/view/229",
+    linkLabel: "Article Page",
+    pdfUrl: "https://jieee.a2zjournals.com/index.php/ieee/article/download/229/176",
   },
   {
     id: 2,
@@ -88,7 +98,10 @@ export const PUBLICATIONS: Publication[] = [
     date: "May 2025",
     type: "Journal",
     venue:
-      "International Journal of Innovative Research in Technology (IJIRT), Vol. 11, Issue 11",
+      "International Journal of Innovative Research in Technology (IJIRT), Vol. 11, Issue 12, pp. 2308–2317",
+    url: "https://ijirt.org/article?manuscript=177504",
+    linkLabel: "Article Page",
+    pdfUrl: "https://ijirt.org/publishedpaper/IJIRT177504_PAPER.pdf",
   },
   {
     id: 3,
@@ -97,6 +110,8 @@ export const PUBLICATIONS: Publication[] = [
     type: "Conference",
     venue:
       'Multidisciplinary International Conference on "Sustainable Future: A Global Convergence of Business, Technology & Education"',
+    url: "https://nitratextile.org/research-papers/",
+    linkLabel: "NITRA Index",
   },
   {
     id: 4,
@@ -104,7 +119,10 @@ export const PUBLICATIONS: Publication[] = [
     date: "April 2024",
     type: "Conference",
     venue:
-      "2nd International Student Conference on Multidisciplinary and Current Technical Research (ISCMCTR 2024), MITS Gwalior",
+      "Proceedings of 2nd ISCMCTR-2024, MITS Gwalior • Bharti Publications (ISBN: 978-93-48059-79-6), pp. 255–259",
+    url: "https://sites.google.com/mitsgwalior.in/iscmctr-2025",
+    linkLabel: "Conference Site",
+    pdfUrl: "/papers/Need_for_Internet_Security_in_Social_Networks_ISCMCTR_2024.pdf",
   },
 ];
 

@@ -20,10 +20,11 @@ import {
   Compass,
   Cpu,
   Download,
+  ExternalLink,
   FlaskConical,
   FolderGit2,
-  Globe,
   GraduationCap,
+  Link2,
   Mail,
   MapPin,
 } from "lucide-react";
@@ -71,13 +72,24 @@ export default function Home() {
                   Email Me
                 </a>
                 <a
-                  href={PROFILE.website}
+                  href={PROFILE.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={buttonVariants({ variant: "outline" })}
+                >
+                  <Link2 className="mr-2 h-4 w-4" />
+                  {PROFILE.linkedinDisplay}
+                  <ExternalLink className="ml-1.5 h-3.5 w-3.5" />
+                </a>
+                <a
+                  href={PROFILE.scholar}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={buttonVariants({ variant: "secondary" })}
                 >
-                  <Globe className="mr-2 h-4 w-4" />
-                  {PROFILE.websiteDisplay}
+                  <GraduationCap className="mr-2 h-4 w-4" />
+                  {PROFILE.scholarDisplay}
+                  <ExternalLink className="ml-1.5 h-3.5 w-3.5" />
                 </a>
                 <a
                   href="/Amrita_Rajvansh_ATS_Resume.pdf"
@@ -357,15 +369,26 @@ export default function Home() {
             <p>
               &copy; 2026 {PROFILE.name} — {PROFILE.location}
             </p>
-            <a
-              href={PROFILE.website}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1.5 hover:text-primary"
-            >
-              <Globe className="h-3.5 w-3.5" />
-              <span>{PROFILE.websiteDisplay}</span>
-            </a>
+            <div className="flex flex-wrap items-center gap-4">
+              <a
+                href={PROFILE.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1.5 hover:text-primary"
+              >
+                <Link2 className="h-3.5 w-3.5" />
+                <span>{PROFILE.linkedinDisplay}</span>
+              </a>
+              <a
+                href={PROFILE.scholar}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1.5 hover:text-primary"
+              >
+                <GraduationCap className="h-3.5 w-3.5" />
+                <span>{PROFILE.scholarDisplay}</span>
+              </a>
+            </div>
           </div>
         </footer>
       </main>
